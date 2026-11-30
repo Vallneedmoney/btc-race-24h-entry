@@ -40,7 +40,7 @@ on a dev-equivalent window.
 ## Measured results (dev window, `grade-local --driver process`)
 
 - Net PnL **+$74.72**, 360 trades, 0 rejected orders, max drawdown **0.26%**
-- Net PnL at 2x fees: +$57.54 (still strongly positive)
+- Net PnL at 2x fees: +$57.48 (still strongly positive)
 - Guardrails: trades ≥ 1 ✓, drawdown ≤ 25% ✓, no future bars ✓,
   two executions reproduce byte for byte ✓
 - Live dev board: +$74.72 ranks ~68th of 2,388 graded entries (24 entries
